@@ -90,7 +90,7 @@
                 <i class="fa-solid fa-arrow-left"></i> Back to Stats
             </button>
         </div>
-        <iframe id="externalIframe" class="flex-1 w-full border-none bg-slate-950"></iframe>
+        <iframe id="externalIframe" allow="camera; microphone" class="flex-1 w-full border-none bg-slate-950"></iframe>
     </div>
 
     <!-- SPLASH SCREEN -->
@@ -120,7 +120,7 @@
             </div>
 
             <!-- EXTRA LINKS -->
-            <div id="extraLinks" class="mt-8 sm:mt-12 flex flex-row flex-wrap justify-center gap-4 sm:gap-6 z-30 relative max-w-3xl">
+            <div id="extraLinks" class="mt-8 sm:mt-12 flex flex-row flex-wrap justify-center gap-4 sm:gap-6 z-30 relative max-w-4xl">
                 <button onclick="openExternalLink('https://townsendb102.github.io/RAFDA/', 'RAFDA Scorer')" class="group relative overflow-hidden rounded-xl bg-slate-900 border border-slate-700 hover:border-raf-blue shadow-lg transition-all hover:scale-105 flex flex-col items-center w-36 sm:w-48 h-24 sm:h-32">
                     <img src="rafda.jpg" alt="RAFDA" class="w-full h-full object-cover bg-white" onerror="this.src='https://placehold.co/200x100/1e293b/ffffff?text=Missing+rafda.jpg'">
                     <div class="absolute bottom-0 w-full bg-black/80 py-1.5 border-t border-slate-700/50">
@@ -138,6 +138,13 @@
                     <img src="100k.jpg" alt="100K Tracker" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/200x100/1e1b4b/818cf8?text=100K+Tracker'">
                     <div class="absolute bottom-0 w-full bg-black/80 py-1.5 border-t border-slate-700/50">
                         <span class="font-display font-bold text-white tracking-wider text-[10px] sm:text-sm text-center block w-full uppercase">100K TRACKER</span>
+                    </div>
+                </button>
+                <!-- RAFDARTS FlightLab AI Coach -->
+                <button onclick="openExternalLink('https://townsendb102.github.io/RAFDARTS-FLIGHT-LAB/', 'RAFDARTS FlightLab AI')" class="group relative overflow-hidden rounded-xl bg-slate-900 border border-slate-700 hover:border-sky-400 shadow-lg transition-all hover:scale-105 flex flex-col items-center w-36 sm:w-48 h-24 sm:h-32">
+                    <img src="flightlab.jpg" alt="FlightLab AI" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/200x100/060d1c/38bdf8?text=FlightLab+AI'">
+                    <div class="absolute bottom-0 w-full bg-black/80 py-1.5 border-t border-slate-700/50">
+                        <span class="font-display font-bold text-white tracking-wider text-[10px] sm:text-sm text-center block w-full uppercase">FLIGHTLAB AI</span>
                     </div>
                 </button>
             </div>
